@@ -59,6 +59,6 @@ tempfile = "3"
 thiserror = "2.0"
 tokio = { version = "1.53.3", features = ["full"] }
 tokio-postgres = "0.7.18"
-walkdir = "2.5.0"
+walkdir = "3.1.0"
 xz2 = { version = "0.1.7", features = ["tokio"] }
 zstd = { version = "0.14.2", features = ["zstdmt"] }
